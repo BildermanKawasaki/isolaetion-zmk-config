@@ -7,7 +7,7 @@
 /dts-v1/;
 #include <rpi_pico/rp2040.dtsi>
 #include <freq.h>
-#include "vault35-pinctl.dtsi"
+//#include "vault35-pinctl.dtsi"
 #include <dt-bindings/zmk/matrix_transform.h>
 
 / {
@@ -29,7 +29,7 @@
     // 2 x 3u or  2.25u-2.75u
     transform_2_bars: transform_2_bars {
         compatible = "zmk,matrix-transform";
-        columns = <15>;
+        columns = <12>;
         rows = <5>;
         map = <
         RC(0,0) RC(0,1) RC(0,2) RC(0,3) RC(0,4) RC(0,5) 
