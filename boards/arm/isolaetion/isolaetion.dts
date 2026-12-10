@@ -28,7 +28,7 @@
 	};
 
     // 2 x 3u or  2.25u-2.75u
-    transform_2_bars: transform_uni_3x2u {
+    transform_uni_3x2u: transform_uni_3x2u {
         compatible = "zmk,matrix-transform";
         columns = <12>;
         rows = <5>;
@@ -99,7 +99,7 @@
 		//	label = "second_stage_bootloader";
 		//	reg = <0x00000000 0x100>;
 		//	read-only;
-		};
+		//};
 
 		/*
 		 * Usable flash. Starts at 0x100, after the bootloader. The partition
