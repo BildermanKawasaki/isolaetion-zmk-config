@@ -1,11 +1,11 @@
-if BOARD_VAULT35
+if BOARD_ISOLAETION
 
 config BOARD
-    default "vault35"
+    default "isolaetion"
     depends on SOC_RP2040
 
 config ZMK_KEYBOARD_NAME
-    default "Vault 35"
+    default "isolaetion"
 
 config RP2_FLASH_W25Q080
 	default y
