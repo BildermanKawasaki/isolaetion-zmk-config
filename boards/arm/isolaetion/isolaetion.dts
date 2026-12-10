@@ -99,7 +99,7 @@
 		//	label = "second_stage_bootloader";
 		//	reg = <0x00000000 0x100>;
 		//	read-only;
-		//};
+		};
 
 		/*
 		 * Usable flash. Starts at 0x100, after the bootloader. The partition
