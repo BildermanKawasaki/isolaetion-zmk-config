@@ -1,10 +1,11 @@
 file_format: "1"
-id: vault35
-name: Vault 35 (RP2040)
+id: isolaetion
+name: isolaetion
 type: board
 arch: arm
 features:
   - encoders
+  - keys
 outputs:
   - usb
-url: https://mechvault.net/
+url: https://www.haikey.design
